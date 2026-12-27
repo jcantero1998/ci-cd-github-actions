@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo CI/CD - GitHub Actions</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+    }
+    main {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 2rem;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #065f46;
+      color: #6ee7b7;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    p { color: #94a3b8; line-height: 1.5; margin-bottom: 1.25rem; }
+    code {
+      background: #0f172a;
+      padding: 0.2rem 0.45rem;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Despliegue activo</span>
+    <h1>Pipeline CI/CD con GitHub Actions</h1>
+    <p>Aplicación estática validada, empaquetada y desplegada automáticamente.</p>
+    <p>Versión de build: <code>__BUILD_VERSION__</code></p>
+  </main>
+</body>
+</html>
