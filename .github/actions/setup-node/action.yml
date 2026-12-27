@@ -1,0 +1,20 @@
+name: Setup Node
+description: Configura Node.js e instala dependencias de forma reproducible
+
+inputs:
+  node-version:
+    description: Versión de Node.js a instalar
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Configurar Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+        cache: 'npm'
+
+    - name: Instalar dependencias
+      run: npm ci
+      shell: bash
